@@ -747,6 +747,8 @@ p:has(> .btn){ display:flex; flex-wrap:wrap; gap:12px; }
   .ptable__row .hide-sm{ display:none; }
   .props{ grid-template-columns:1fr 1fr; }
   .foot-top{ grid-template-columns:1fr; gap:30px; }
+  .foot-col ul{ display:grid; grid-template-columns:1fr 1fr; gap:13px 18px; }
+  .foot-col li{ min-width:0; }
   .foot-bottom{ flex-direction:column; align-items:flex-start; }
   .page-hero{ padding-top:118px; }
 }
