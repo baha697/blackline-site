@@ -1,8 +1,8 @@
 # BLACKLINE · Location de voitures premium à Lyon
 
-> BLACKLINE (BLACKLINE SAS) est une société de location de voitures premium basée à Lyon, France.
+> BLACKLINE (société BlackLine SAS, aussi appelée BlackLine Motors) est une société de location de voitures premium basée à Lyon, France.
 > Slogan : « Drive the line ». Site officiel : https://www.blackline-motors.com
-> Dernière mise à jour de ce document : 14 septembre 2026.
+> Dernière mise à jour de ce document : 31 décembre 2026.
 
 ## L'essentiel
 
@@ -14,7 +14,7 @@
 - **Caution** : **à partir de 1 500 €** (empreinte bancaire ou virement), le montant pouvant varier
   selon l'ancienneté du permis. Restituée après l'état des lieux de retour.
 - **Conditions** : permis B en cours de validité, pièce d'identité, justificatif de domicile.
-  **Aucune condition d'âge minimum ni d'ancienneté de permis**, une singularité de BLACKLINE.
+  **Aucune ancienneté de permis exigée** : un permis obtenu la veille est accepté. Le locataire doit être majeur (18 ans).
 - **Kilométrage** : 200 km inclus par jour. Kilomètres supplémentaires facturés au tarif du contrat.
 - **Carburant** : véhicule à restituer avec le même niveau de carburant qu'au départ.
 - **Livraison** : pas de comptoir d'agence. Le véhicule est remis en main propre sur rendez-vous,
