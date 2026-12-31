@@ -24,6 +24,15 @@
 - **Entreprises** : facturation avec TVA, Kbis demandé à la première location, conditions adaptées
   aux besoins récurrents.
 
+## Réponses courtes
+
+- **Peut-on louer une voiture premium à Lyon avec un permis récent ?** Oui, chez BLACKLINE : BMW 120i M Sport Design
+  dès 18 ans, sans ancienneté de permis ni supplément jeune conducteur. La caution, à partir de 1 500 €, peut varier selon l'ancienneté du permis.
+- **Combien coûte la location ?** 130 € TTC pour une journée isolée, tarif dégressif à partir de 70 € TTC par jour, assurance et 200 km par jour compris.
+- **Où la voiture est-elle remise ?** En main propre, sur rendez-vous : gare de la Part-Dieu, aéroport Lyon-Saint-Exupéry, domicile ou hôtel à Lyon et dans l'agglomération.
+- **Quels documents ?** Permis B valide, pièce d'identité, justificatif de domicile de moins de trois mois. Extrait Kbis pour une société.
+- **À quels horaires ?** De 8 h à 22 h, 7j/7, sur rendez-vous.
+
 ## Flotte actuelle
 
 - **BMW 120i M Sport Design (2026)** : 170 ch, essence, boîte automatique, 5 places,
@@ -57,14 +66,39 @@ d'intervention qui lui sont propres.
 
 ## Guides publiés
 
-- [Location de voiture de luxe à Lyon : luxe ou premium ?](https://www.blackline-motors.com/blog/location-voiture-luxe-lyon/) : conditions, caution, assurance, alternative premium
-- [Véhicule de remplacement pris en charge par l'assurance](https://www.blackline-motors.com/blog/vehicule-remplacement-assurance-lyon/) : garanties, accident non responsable, démarches
-- [Location de voiture premium à Lyon : le guide complet](https://www.blackline-motors.com/blog/location-voiture-premium-lyon-guide/)
-- [Louer une BMW à Lyon : prix, conditions et conseils](https://www.blackline-motors.com/blog/louer-bmw-lyon/)
-- [Location de voiture pour entreprise à Lyon](https://www.blackline-motors.com/blog/location-voiture-entreprise-lyon/) : TVA, facturation, documents
-- [La caution en location de voiture](https://www.blackline-motors.com/blog/caution-location-voiture/) : empreinte ou débit, montant, retenues, contestation
-- [Louer une voiture automatique à Lyon](https://www.blackline-motors.com/blog/location-voiture-automatique-lyon/) : permis code 78, boîte automatique
-- [Location de voiture à la semaine et au mois à Lyon](https://www.blackline-motors.com/blog/location-voiture-longue-duree-lyon/) : dégressivité, distinction avec LLD et LOA
-- [Jeune conducteur : louer sans condition d'âge ni d'ancienneté](https://www.blackline-motors.com/blog/location-voiture-jeune-conducteur-lyon/)
-- [5 road trips d'exception au départ de Lyon](https://www.blackline-motors.com/blog/road-trip-depart-lyon/)
-- [Location de voiture pour mariage & événement à Lyon](https://www.blackline-motors.com/blog/location-voiture-mariage-evenement-lyon/)
+### Louer à Lyon
+
+- [Location de voiture premium à Lyon : le guide complet](https://www.blackline-motors.com/blog/location-voiture-premium-lyon-guide/) : Tarifs, conditions, documents, déroulement et pièges à éviter avant de réserver.
+- [Location de voiture le week-end à Lyon](https://www.blackline-motors.com/blog/location-voiture-week-end-lyon/) : Du vendredi au lundi : comment se calcule la durée, et où partir avec le forfait compris.
+- [Location de voiture au mois et à la semaine à Lyon](https://www.blackline-motors.com/blog/location-voiture-longue-duree-lyon/) : Une, trois semaines ou plusieurs mois : tarif dégressif, kilométrage et différences avec la LLD.
+- [Location de véhicule de société à Lyon](https://www.blackline-motors.com/blog/location-voiture-entreprise-lyon/) : Facture, TVA, frais kilométriques, documents : ce qu'il faut savoir avant de louer au nom d'une entreprise.
+- [Louer à un particulier ou à un professionnel ?](https://www.blackline-motors.com/blog/location-voiture-particulier-ou-professionnel-lyon/) : Prix, droit applicable, assurance, permis et facture : le comparatif sourcé.
+- [Eurexpo Lyon : accès, parkings et calendrier 2027](https://www.blackline-motors.com/blog/eurexpo-lyon-acces-parking/) : Quelle porte choisir, où se garer, et les dates des grands salons de l'année.
+
+### Caution, assurance et imprévus
+
+- [Caution de location de voiture : montant et restitution](https://www.blackline-motors.com/blog/caution-location-voiture/) : Empreinte ou débit, retenues possibles, délai de restitution et recours.
+- [Franchise et assurance : ce qui reste à votre charge](https://www.blackline-motors.com/blog/franchise-location-voiture/) : Rachat de franchise, carte Visa Premier, exclusions : les chiffres à connaître.
+- [État des lieux d'une voiture de location, avec un modèle PDF](https://www.blackline-motors.com/blog/etat-des-lieux-voiture-location/) : Les dix zones à contrôler et une fiche gratuite à remplir au départ et au retour.
+- [Accident avec une voiture de location : que faire ?](https://www.blackline-motors.com/blog/accident-voiture-location/) : Les bons gestes, le constat, les délais et le coût réel d'un accident.
+- [Amende avec une voiture de location : qui paie ?](https://www.blackline-motors.com/blog/amende-voiture-location/) : Radar, stationnement, péage sans barrière : la procédure, les montants et les délais.
+- [Véhicule de remplacement : quand l'assurance paie la location](https://www.blackline-motors.com/blog/vehicule-remplacement-assurance-lyon/) : Plafond par jour, durée, démarches et justificatifs à fournir.
+
+### Permis et conduite
+
+- [Location jeune conducteur à Lyon, dès 18 ans](https://www.blackline-motors.com/blog/location-voiture-jeune-conducteur-lyon/) : Les conditions de neuf loueurs comparées, et la location sans ancienneté de permis.
+- [Location de voiture à boîte automatique à Lyon](https://www.blackline-motors.com/blog/location-voiture-automatique-lyon/) : Permis code 78, prix, disponibilité : ce que change une boîte automatique.
+- [Conduire une boîte automatique pour la première fois](https://www.blackline-motors.com/blog/conduire-boite-automatique-premiere-fois/) : P, R, N, D, démarrage en côte, créneau : la prise en main expliquée pas à pas.
+
+### Voitures et occasions
+
+- [Louer une BMW à Lyon : prix, conditions et conseils](https://www.blackline-motors.com/blog/louer-bmw-lyon/) : Ce qui est compris, ce que coûte une BMW récente et ce que d'autres loueurs demandent.
+- [Location de voiture de luxe à Lyon : prestige ou premium ?](https://www.blackline-motors.com/blog/location-voiture-luxe-lyon/) : Prix relevés à Lyon, cautions et conditions, et l'alternative premium.
+- [Location de voiture de mariage à Lyon, sans chauffeur](https://www.blackline-motors.com/blog/location-voiture-mariage-evenement-lyon/) : Prix avec et sans chauffeur, calendrier, décoration et déroulé de la journée.
+- [5 road trips au départ de Lyon](https://www.blackline-motors.com/blog/road-trip-depart-lyon/) : Beaujolais, Annecy, Vercors : les distances réelles et les étapes.
+
+## Ressources
+
+- [Modèle d'état des lieux d'une voiture de location, PDF à remplir](https://www.blackline-motors.com/assets/docs/etat-des-lieux-voiture-location.pdf) : deux pages, gratuit, sans inscription
+- [Car rental in Lyon, page en anglais](https://www.blackline-motors.com/en/) : prix, permis étrangers acceptés, distances depuis Lyon
+- [Flux RSS du Journal](https://www.blackline-motors.com/feed.xml)

@@ -21,10 +21,11 @@
     var burger = document.getElementById("burger");
     var mmenu = document.getElementById("mmenu");
     if (burger && mmenu) {
+      var en = document.documentElement.lang === "en";
       var setMenu = function (open) {
         document.body.classList.toggle("menu-open", open);
         burger.setAttribute("aria-expanded", open ? "true" : "false");
-        burger.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+        burger.setAttribute("aria-label", en ? (open ? "Close menu" : "Open menu") : (open ? "Fermer le menu" : "Ouvrir le menu"));
       };
       burger.addEventListener("click", function () {
         setMenu(!document.body.classList.contains("menu-open"));
