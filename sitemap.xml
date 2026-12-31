@@ -1,30 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.blackline-motors.com/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.blackline-motors.com/vehicules/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.blackline-motors.com/vehicules/bmw-120i/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.blackline-motors.com/tarifs/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.blackline-motors.com/faq/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/a-propos/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.blackline-motors.com/contact/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/location-voiture-premium-lyon-guide/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/louer-bmw-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/location-voiture-jeune-conducteur-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/road-trip-depart-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/location-voiture-mariage-evenement-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture/part-dieu/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture/confluence/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture/villeurbanne/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture/aeroport-lyon-saint-exupery/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture/bron/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture/ecully/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/location-voiture-entreprise-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/caution-location-voiture/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/location-voiture-automatique-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/blog/location-voiture-longue-duree-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.blackline-motors.com/location-voiture-permis-recent-lyon/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.blackline-motors.com/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://www.blackline-motors.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.blackline-motors.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackline-motors.com/"/></url>
+  <url><loc>https://www.blackline-motors.com/vehicules/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/vehicules/bmw-120i/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/tarifs/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture-permis-recent-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/faq/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/contact/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/a-propos/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture/part-dieu/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture/aeroport-lyon-saint-exupery/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture/villeurbanne/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture/confluence/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture/bron/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/location-voiture/ecully/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/en/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://www.blackline-motors.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.blackline-motors.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackline-motors.com/"/></url>
+  <url><loc>https://www.blackline-motors.com/blog/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-premium-lyon-guide/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-week-end-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-longue-duree-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-entreprise-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-particulier-ou-professionnel-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/eurexpo-lyon-acces-parking/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/caution-location-voiture/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/franchise-location-voiture/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/etat-des-lieux-voiture-location/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/accident-voiture-location/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/amende-voiture-location/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.blackline-motors.com/blog/vehicule-remplacement-assurance-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-jeune-conducteur-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-automatique-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/conduire-boite-automatique-premiere-fois/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/louer-bmw-lyon/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.blackline-motors.com/blog/location-voiture-luxe-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/location-voiture-mariage-evenement-lyon/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.blackline-motors.com/blog/road-trip-depart-lyon/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
