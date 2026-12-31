@@ -469,7 +469,7 @@ a.car .car__cta svg{ width:14px; height:14px; }
 
 /* ---------- Footer ---------- */
 .site-footer{ border-top:1px solid var(--line); padding-block:56px 30px; background:linear-gradient(180deg,transparent, rgba(0,11,67,.25)); }
-.foot-top{ display:grid; grid-template-columns:1.5fr 1fr 1fr 1.1fr; gap:40px; margin-bottom:44px; }
+.foot-top{ display:grid; grid-template-columns:1.35fr .85fr 1fr 1.15fr 1.3fr; gap:32px; margin-bottom:44px; }
 .foot-brand img{ height:46px; width:auto; margin-bottom:16px; }
 .foot-brand .word{ font-family:var(--font-brand); letter-spacing:.3em; color:var(--white); font-size:1.1rem; }
 .foot-brand p{ font-size:.85rem; color:var(--silver-dim); margin-top:12px; max-width:34ch; }
@@ -488,6 +488,13 @@ a.car .car__cta svg{ width:14px; height:14px; }
 /* ---------- Page hero (pages internes) ---------- */
 .page-hero{ padding-top:150px; padding-bottom:20px; }
 .page-hero .h-xl{ margin-top:16px; }
+/* Titres sur téléphone : les mots longs (Villeurbanne, remplacement) tiennent dans l’écran */
+@media (max-width:640px){
+  .page-hero .display{ overflow-wrap:break-word; }
+  .btn{ white-space:normal; text-align:center; }
+  .page-hero .h-xl{ font-size:clamp(1.45rem,7.4vw,2.2rem); }
+  .page-hero .h-lg{ font-size:clamp(1.3rem,6.2vw,1.9rem); }
+}
 .page-hero .lead{ margin-top:18px; }
 
 /* ---------- Fil d'Ariane ---------- */
@@ -580,6 +587,13 @@ a.car .car__cta svg{ width:14px; height:14px; }
 .prose .note{ border:1px solid var(--line); border-radius:var(--radius); background:var(--navy-3);
   padding:18px 22px; margin:24px 0; font-size:.92rem; }
 /* Encadré « L'essentiel », tableaux et sources */
+.toc{ border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:20px 0; margin:0 0 36px; }
+.toc ol{ margin:0 0 0 18px; columns:2; column-gap:34px; }
+.toc li{ font-size:.9rem; margin-bottom:7px; break-inside:avoid; }
+.toc a{ border-bottom-color:transparent; color:var(--silver); }
+.toc a:hover{ color:var(--white); }
+.prose h2[id]{ scroll-margin-top:96px; }
+@media (max-width:640px){ .toc ol{ columns:1; } }
 .brief{ border:1px solid var(--line-strong); border-radius:var(--radius); background:var(--navy-3); padding:22px 24px; margin:0 0 30px; }
 .brief__t{ font-size:.66rem !important; letter-spacing:.2em; text-transform:uppercase; color:var(--silver-dim) !important; margin-bottom:12px !important; }
 .brief ul{ margin:0 0 0 18px; }
@@ -595,14 +609,29 @@ a.car .car__cta svg{ width:14px; height:14px; }
 .tbl tr.is-us th, .tbl tr.is-us td{ background:rgba(255,255,255,.05); color:var(--white); }
 .prose .src{ font-size:.86rem; }
 .prose .src li{ font-size:.86rem; margin-bottom:6px; }
+.themes{ display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+.themes a{ border:1px solid var(--line-strong); border-radius:999px; padding:10px 18px; font-size:.84rem; color:var(--silver); transition:.3s; }
+.themes a:hover{ color:var(--white); border-color:var(--white); }
+section[id]{ scroll-margin-top:72px; }
+p:has(> .btn){ display:flex; flex-wrap:wrap; gap:12px; }
+.fig{ margin:26px 0; border:1px solid var(--line); border-radius:var(--radius); background:var(--navy-3); padding:20px 16px 16px; }
+.fig svg{ display:block; width:100%; max-width:560px; height:auto; margin:0 auto; }
+.fig figcaption{ margin-top:14px; font-size:.8rem; color:var(--silver-dim); text-align:center; }
+.tbl--c td{ white-space:nowrap; font-variant-numeric:tabular-nums; }
+.split > div > p + p{ margin-top:14px; }
 @media (max-width:640px){
-  .tbl thead{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-  .tbl table, .tbl tbody, .tbl tr, .tbl th, .tbl td, .tbl caption{ display:block; }
-  .tbl tbody tr{ padding:14px 16px; }
-  .tbl tbody tr:first-child{ border-top:0; }
-  .tbl tbody th{ padding:0 0 8px; }
-  .tbl tbody td{ padding:4px 0; }
-  .tbl td[data-l]::before{ content:attr(data-l); display:block; font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:var(--silver-dim); }
+  .tbl--s thead{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .tbl--s :is(tbody, tr, th, td, caption){ display:block; }
+  .tbl--s table{ display:flex; flex-direction:column; }
+  .tbl--s caption{ order:2; }
+  .tbl--s tbody tr{ padding:14px 16px; }
+  .tbl--s tbody tr:first-child{ border-top:0; }
+  .tbl--s tbody th{ padding:0 0 8px; }
+  .tbl--s tbody td{ padding:4px 0; }
+  .tbl--s td[data-l]::before{ content:attr(data-l); display:block; font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:var(--silver-dim); }
+  .tbl:not(.tbl--s) :is(th, td){ padding:11px 12px; font-size:.88rem; }
+  .tbl:not(.tbl--s) thead th{ font-size:.6rem; letter-spacing:.08em; }
+  .tbl:not(.tbl--s):not(.tbl--c) tbody th{ width:40%; }
 }
 
 /* ---------- FAQ ---------- */
@@ -703,6 +732,14 @@ a.car .car__cta svg{ width:14px; height:14px; }
   .posts::-webkit-scrollbar{ display:none; }
   .posts > *{ flex:0 0 84%; scroll-snap-align:center; }
   /* … sauf sur la page Journal elle-même : grille verticale */
+  .posts--list{ display:grid; grid-template-columns:1fr; gap:12px; margin-inline:0; padding-inline:0; overflow:visible; }
+  .posts--list > *{ flex:none; }
+  .posts--list .post-card{ flex-direction:row; }
+  .posts--list .post-card__img{ flex:0 0 32%; aspect-ratio:auto; }
+  .posts--list .post-card__body{ padding:14px 16px; gap:6px; }
+  .posts--list .post-card__body h3{ font-size:.95rem; }
+  .posts--list .post-card__body p{ display:none; }
+  .posts--list .post-card__meta{ padding-top:8px; }
   .posts--stack{ display:grid; grid-template-columns:1fr; margin-inline:0; padding-inline:0; overflow:visible; }
   .posts--stack > *{ flex:none; }
 
